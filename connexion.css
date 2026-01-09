@@ -1,0 +1,121 @@
+body{
+    width: 100%;
+    margin: 0;
+    height: 100%;
+    background-color: lightgray;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.container{
+    width: 550px;
+    height: 450px;
+    background-color: white;
+    margin-top: 65px;
+    border-radius: 10px;
+
+}
+.entete{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(228, 228, 228);
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+}
+.sous_entete{
+  width: 95%;
+    height: 40px;
+    background-color: skyblue;
+    margin-top: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    margin-left: 15px;
+   border-radius: 6px;
+    color: white;   
+}
+.formulaire{
+    width: 550px;
+    height:275px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+form{
+    width:260px;
+    height: 230px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;   
+}
+.foot{
+    width: 550px;
+    height: 50px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 6px;
+    background-color: rgb(230, 230, 230);
+}
+.btn1{
+    border: none;
+    border-radius: 4px;
+    margin: 2px;
+    color: white;
+    width: 177px;
+    height: 30px;
+    font-size: 12px;
+}
+.c-yellow{
+    background-color: orange;
+}
+.c-blue{
+    background-color: skyblue;
+}
+.c-green{
+    background-color: lightgreen;
+    
+}
+.SD{
+    text-decoration: none;
+    color: inherit;
+}
+input{
+    border-radius: 0px 5px 5px 0px;
+    margin: 10px 0px 10px 0px;
+    border: 1px solid lightgray;
+    width: 234px;
+    height: 30px;
+
+}
+label{
+    background-color: lightgray;
+    margin-top: 10px;
+    padding: 10px;
+    padding-bottom: 23.5px;
+    border-radius: 5px 0px 0px 5px;
+}
+.remp{
+    display: flex;
+    flex-direction: row;
+    height: 30px;
+    margin-bottom: 20px;
+}
+    .btn{
+        background-color: skyblue;
+        border: none;
+        border-radius: 6px;
+        color: white;
+        width: 120px;
+        height: 30px;
+        margin-top: 15px;
+        margin-left: 5px;
+    }
+    .connexion{
+        margin-left: 140px;
+    }
